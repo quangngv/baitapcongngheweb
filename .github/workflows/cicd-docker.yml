@@ -32,7 +32,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: Soumek Xaynguyen/it4409-sample:staging
+          tags: quangngv/it4409-sample:staging
 
   deploy:
     name: Deploy to Server
